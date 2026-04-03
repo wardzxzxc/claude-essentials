@@ -13,13 +13,13 @@
       "name": "ce",
       "source": "./plugins/ce/",
       "description": "Claude Essentials - Complete development toolkit with 9 commands, 24 skills, and 4 agents unified under ce namespace",
-      "version": "3.0.1",
+      "version": "3.0.2",
       "author": {
         "name": "Riley Hilliard",
         "url": "https://github.com/rileyhilliard"
       },
-      "homepage": "https://github.com/rileyhilliard/claude-essentials",
-      "repository": "https://github.com/rileyhilliard/claude-essentials",
+      "homepage": "https://github.com/wardzxzxc/claude-essentials",
+      "repository": "https://github.com/wardzxzxc/claude-essentials",
       "license": "MIT",
       "keywords": [
         "commands",
