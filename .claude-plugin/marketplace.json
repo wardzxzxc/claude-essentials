@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Essential Claude Code configuration with practical commands, specialized agents, and battle-tested development skills for daily workflows",
-    "version": "3.0.1"
+    "version": "3.0.2"
   },
   "plugins": [
     {
